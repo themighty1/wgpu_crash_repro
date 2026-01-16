@@ -1,0 +1,16 @@
+[package]
+name = "wgpu_crash_repro"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "wgpu_crash_repro"
+path = "src/lib.rs"
+
+[[bin]]
+name = "crash_demo"
+path = "src/main.rs"
+
+[dependencies]
+wgpu = "23"
+pollster = "0.3"
