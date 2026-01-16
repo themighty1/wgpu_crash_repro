@@ -54,14 +54,8 @@ cargo run
 Expected: Segmentation fault during pipeline creation
 Actual on other drivers: May work fine (driver-specific bug)
 
-## Workaround
-
-The crash can be avoided by:
-1. Using smaller return types
-2. Avoiding read-modify-write patterns on the same array element
-3. Using local variables instead of array indexing for intermediate values
-4. Testing with a different Vulkan driver (e.g., NVIDIA, Intel)
-
 ## System Information
 
-Run `vulkaninfo` to get detailed Vulkan driver information.
+	deviceName        = AMD Radeon Graphics (RADV REMBRANDT)
+	deviceName        = llvmpipe (LLVM 20.1.8, 256 bits)
+
